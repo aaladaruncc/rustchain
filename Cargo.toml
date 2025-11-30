@@ -1,0 +1,27 @@
+[package]
+name = "rustchain"
+version = "0.1.0"
+edition = "2021"
+description = "A lightweight, flexible agent framework for building LLM-powered applications in Rust"
+license = "MIT"
+keywords = ["llm", "agent", "ai", "openai", "framework"]
+categories = ["development-tools", "asynchronous"]
+readme = "README.md"
+
+[dependencies]
+# Core dependencies - required for the framework
+tokio = { version = "1.0", features = ["full"] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+async-trait = "0.1"
+anyhow = "1.0"
+reqwest = { version = "0.11", features = ["json"] }
+
+[dev-dependencies]
+# Dependencies only needed for examples
+dotenv = "0.15"
+chrono = { version = "0.4", features = ["serde"] }
+
+[[example]]
+name = "simple_agent"
+path = "examples/simple_agent.rs"
